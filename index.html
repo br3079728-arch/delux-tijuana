@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delux Tijuana Carwash</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: white;
+      background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    header {
+      padding: 30px;
+      text-align: center;
+      animation: fadeDown 1s ease;
+    }
+
+    @keyframes fadeDown {
+      from {transform: translateY(-40px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      letter-spacing: 3px;
+      color: #38bdf8;
+    }
+
+    nav {
+      text-align: center;
+      padding: 15px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 50px;
+      text-align: center;
+      margin: 30px;
+      border-radius: 20px;
+      background: rgba(15,23,42,0.85);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+      animation: fadeUp 1s ease;
+    }
+
+    @keyframes fadeUp {
+      from {transform: translateY(40px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(30,41,59,0.95);
+      padding: 20px;
+      border-radius: 20px;
+      transition: all 0.4s ease;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    }
+
+    .card:hover {
+      transform: translateY(-12px) scale(1.04);
+      box-shadow: 0 15px 40px rgba(56,189,248,0.6);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 10px;
+      transition: 0.4s;
+    }
+
+    .card:hover img {
+      transform: scale(1.08);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 30px;
+      background: linear-gradient(45deg, #38bdf8, #0ea5e9);
+      color: black;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.4s;
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #38bdf8;
+      background: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+      font-size: 0.9em;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Delux Tijuana Carwash</h1>
+  <p>¡Tu auto como nuevo, nivel premium!</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+  <h2>Bienvenido</h2>
+  <p>Servicio de detallado automotriz profesional en Tijuana. Calidad, brillo y protección premium para tu vehículo.</p>
+  <a class="btn" href="#contacto">Agendar cita</a>
+</section>
+
+<section id="servicios">
+  <h2>Nuestros Servicios</h2>
+  <div class="services">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9">
+      <h3>Detallado Interior</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+      <h3>Detallado Exterior</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f">
+      <h3>Lavado de Motor</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a">
+      <h3>Pulido de Faros</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537">
+      <h3>Encerado</h3>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>📍 Tijuana, Baja California</p>
+  <p>📞 664 780 8881</p>
+  <p>📧 deluxtijuana10@gmail.com</p>
+  <a class="btn" href="https://wa.me/526647808881">Enviar WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2026 Delux Tijuana Carwash</p>
+</footer>
+
+</body>
+</html>
